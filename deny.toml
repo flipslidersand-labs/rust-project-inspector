@@ -7,7 +7,8 @@ all-features = true
 [advisories]
 # yanked crate は deny(CI が fail する)。
 yanked = "deny"
-# RustSec の ignore は .cargo/audit.toml 側で管理する(cargo audit と二重管理しない)。
+# RustSec advisory も cargo deny が検査する。ignore する場合はここに ignore = ["RUSTSEC-..."] を
+# 理由つきで足す(リスクを理解し受容した場合に限る。依存の更新を優先)。
 
 [licenses]
 # 許可ライセンスを明示する。ここに無いものは fail。
