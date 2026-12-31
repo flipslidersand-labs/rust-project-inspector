@@ -157,6 +157,11 @@ Changes are listed in [`CHANGELOG.md`](CHANGELOG.md). / 変更履歴は [`CHANGE
 All 10 inspections are implemented. Roadmap: [epic #1](https://github.com/flipslidersand/rust-project-inspector/issues/1).  
 全 10 inspection 実装済み。ロードマップは [epic #1](https://github.com/flipslidersand/rust-project-inspector/issues/1)。
 
+## Analysis / 分析
+
+- [Analysis](docs/analysis.md) (Japanese): guidelines for changes, assessment, and improvements / 改修の指針・観点別の評価・改善点
+- [Metrics](docs/metrics.csv): weekly commits, pull requests, and issues / 週ごとのコミット・PR・Issue など
+
 ## License
 
 MIT
